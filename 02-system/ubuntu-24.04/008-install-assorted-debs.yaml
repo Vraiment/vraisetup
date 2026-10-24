@@ -20,10 +20,10 @@
           block:
             - import_tasks: ../../common/install-orphan-deb.yaml
               vars:
-                naps2_version: 8.3.2
+                naps2_version: 8.5.1
                 deb_url: https://github.com/cyanfish/naps2/releases/download/v{{ naps2_version }}/naps2-{{ naps2_version }}-linux-x64.deb
-                # Install NAPS2, sha256sum calculated Aug 01st, 2026
-                deb_hash: sha256:fd653b1caea6d076d19a3dcaa14e9f1091ae9267ac84c0379d4766f4a339fe12
+                # Install NAPS2, sha256sum calculated Oct 23nd, 2026
+                deb_hash: sha256:3110069dd53a41ffbea48a26a37c0a9303ca2c262ff0c13aef0d2f445a08aa3d
         - name: Steam
           block:
             - import_tasks: ../../common/install-orphan-deb.yaml
