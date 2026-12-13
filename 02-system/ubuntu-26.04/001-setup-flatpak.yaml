@@ -6,7 +6,20 @@
       apt:
         name:
           - flatpak
-          - gnome-software
-          - gnome-software-plugin-flatpak
         update_cache: yes
         state: present
+    - name: Setup Flathub
+      become: true
+      community.general.flatpak_remote:
+        name: flathub
+        state: present
+        flatpakrepo_url: https://dl.flathub.org/repo/flathub.flatpakrepo
+        method: system
+    - name: Install recommended app store
+      become: true
+      community.general.flatpak:
+        state: present
+        # Installed at system level to ensure is always available
+        method: system
+        name:
+          - io.github.kolunmi.Bazaar
