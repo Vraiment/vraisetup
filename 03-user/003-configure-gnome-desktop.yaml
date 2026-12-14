@@ -129,6 +129,10 @@
             value: "['<Super>Right']"
         - name: Reset media keys shortcuts
           command: /usr/bin/dconf reset -f /org/gnome/settings-daemon/plugins/media-keys/
+        - name: Open Mission Center with Control+Shift+Esc
+          community.general.dconf:
+            key: /org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom0
+            value: "<Shift><Control>Escape"
         - name: Open home folder with Super+f
           community.general.dconf:
             key: /org/gnome/settings-daemon/plugins/media-keys/home
